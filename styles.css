@@ -906,3 +906,74 @@ td { color: #eaf5f9; font-size: 0.9rem; }
   .installments-card th:nth-child(5)::after { content: "SALDO"; }
   .installments-card th:nth-child(6)::after { content: "ESTADO"; }
 }
+
+
+/* Ajuste visual: semáforos con texto blanco; el brillo queda en el bloque
+   de estado y en la barra lateral que identifica cada número de cuota. */
+.status-badge,
+.installment-status {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+.installments-card tbody .installment-row td {
+  background: transparent !important;
+}
+
+/* Las barras laterales mantienen el color del semáforo y su resplandor. */
+.installments-card tbody .installment-row.ok td:first-child::before,
+.installments-card tbody .installment-row.warn td:first-child::before,
+.installments-card tbody .installment-row.bad td:first-child::before,
+.installments-card tbody .installment-row.neutral td:first-child::before {
+  opacity: 1;
+}
+
+/* El color luminoso se concentra en el bloque, no en las letras. */
+.status-badge.ok,
+.installment-status.ok {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+.status-badge.warn,
+.installment-status.warn {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+.status-badge.bad,
+.installment-status.bad {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+.status-badge.neutral,
+.installment-status.neutral {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+
+/* AJUSTE FINAL: todos los bloques del semáforo conservan su luminosidad;
+   únicamente la tipografía queda blanca, sólida y sin resplandor. */
+.status-badge,
+.installment-status,
+.status-badge.ok,
+.status-badge.warn,
+.status-badge.bad,
+.status-badge.neutral,
+.installment-status.ok,
+.installment-status.warn,
+.installment-status.bad,
+.installment-status.neutral {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  text-shadow: none !important;
+}
+
+/* Evita que elementos internos hereden colores luminosos o sombras de texto. */
+.status-badge *,
+.installment-status * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  text-shadow: none !important;
+}
+
+/* No se alteran los fondos, bordes ni box-shadow: el brillo sigue en el bloque. */
