@@ -270,8 +270,12 @@
 
   function classifyAccount(row) {
     const pending = numberOf(row.pendiente);
-    if (String(row.estado || "").toLowerCase() === "cancelado" || pending <= 0) {
+    const loanState = String(row.estado || "").trim().toLowerCase();
+    if (loanState === "cancelado" || pending <= 0) {
       return { kind: "ok", label: "Cancelado" };
+    }
+    if (["moroso", "atrasado", "vencido", "late"].includes(loanState)) {
+      return { kind: "bad", label: "Atrasado" };
     }
 
     const installments = Array.isArray(row.installments) ? row.installments : [];
@@ -297,28 +301,12 @@
     const due = dateKey(item.dueDate);
     const today = todayKey();
     const tomorrow = addDaysKey(1);
-    const sourceStatus = String(item.status || "").trim().toLowerCase();
 
-    // El estado explícito "pendiente" del portal es la fuente de verdad:
-    // no convertirlo automáticamente en "atrasado" solo porque la fecha
-    // almacenada quedó en el pasado. Los estados vencido/atrasado explícitos
-    // sí conservan la clasificación de mora.
-    if (sourceStatus === "atrasado" || sourceStatus === "vencido" || sourceStatus === "late") {
-      return { kind: "bad", label: "Atrasada", code: "late" };
-    }
-
+    if (paid > 0 && due && due < today) return { kind: "bad", label: "Parcial vencida", code: "latePartial" };
+    if (due && due < today) return { kind: "bad", label: "Atrasada", code: "late" };
     if (paid > 0 && due === today) return { kind: "warn", label: "Parcial hoy", code: "partialToday" };
     if (due === today) return { kind: "warn", label: "Vence hoy", code: "today" };
     if (due === tomorrow) return { kind: "warn", label: "Vence mañana", code: "tomorrow" };
-
-    // Solo calcular atraso por fecha cuando el archivo no trae un estado
-    // explícito pendiente. Así se evita reclasificar datos confirmados.
-    if (sourceStatus !== "pendiente" && due && due < today) {
-      return paid > 0
-        ? { kind: "bad", label: "Parcial vencida", code: "latePartial" }
-        : { kind: "bad", label: "Atrasada", code: "late" };
-    }
-
     if (paid > 0) return { kind: "neutral", label: "Pago parcial", code: "partial" };
     return { kind: "neutral", label: "Pendiente", code: "pending" };
   }
