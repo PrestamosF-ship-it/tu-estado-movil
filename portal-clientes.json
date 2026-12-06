@@ -22,7 +22,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 1000000,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 1000000
       },
       {
         "id": "CUO_mx4xw7yu_98r3q",
@@ -33,7 +39,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 1000000,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 1000000
       },
       {
         "id": "CUO_mx4xw7yu_qt3vd",
@@ -44,7 +56,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 1000000,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 1000000
       }
     ]
   },
@@ -71,7 +89,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 484333,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 484333
       },
       {
         "id": "CUO_mx3dp7bj_h98e1",
@@ -82,7 +106,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 484333,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 484333
       },
       {
         "id": "CUO_mx3dp7bj_zkzp6",
@@ -93,7 +123,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 484334,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 484334
       }
     ]
   },
@@ -120,7 +156,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 72650,
+        "lateRawAccrued": 2000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 2000,
+        "pendingTotal": 74650
       },
       {
         "id": "CUO_mx13w9rb_1zq00",
@@ -131,7 +173,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 72650,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 72650
       },
       {
         "id": "CUO_mx13w9rb_q13of",
@@ -142,7 +190,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 72650,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 72650
       },
       {
         "id": "CUO_mx13w9rb_fi689",
@@ -153,7 +207,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 72650,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 72650
       }
     ]
   },
@@ -180,7 +240,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwtnbxbt_ymff4",
@@ -191,7 +257,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 65150,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 65150
       }
     ]
   },
@@ -218,7 +290,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwo3b0co_7myxd",
@@ -229,7 +307,13 @@
         "latePaidAmount": 20000,
         "lateCondonedAmount": 5000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 25000,
+        "latePaidApplied": 20000,
+        "lateCondonedApplied": 5000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwo3b0co_xgqmc",
@@ -240,7 +324,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 10000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 10000,
+        "pendingTotal": 113312
       },
       {
         "id": "CUO_mwo3b0co_piwyw",
@@ -251,7 +341,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo3b0co_9d3ak",
@@ -262,7 +358,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo3b0co_t70qr",
@@ -273,7 +375,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo3b0co_0i2uc",
@@ -284,7 +392,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo3b0co_hocw4",
@@ -295,7 +409,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103316,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103316
       }
     ]
   },
@@ -322,7 +442,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 10000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 10000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 10000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwo0g8va_9io0g",
@@ -333,7 +459,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 10000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 10000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 10000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwo0g8va_8ya47",
@@ -344,7 +476,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo0g8va_gg4sy",
@@ -355,7 +493,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo0g8va_78fu6",
@@ -366,7 +510,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo0g8va_4iye2",
@@ -377,7 +527,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo0g8va_3ocq2",
@@ -388,7 +544,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwo0g8va_o7oka",
@@ -399,7 +561,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103316,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103316
       }
     ]
   },
@@ -426,7 +594,13 @@
         "latePaidAmount": 8000,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 8000,
+        "latePaidApplied": 8000,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwlfivap_kktpv",
@@ -437,7 +611,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 2000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 2000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 2000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwlfivap_fe6zg",
@@ -448,7 +628,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30993,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30993
       },
       {
         "id": "CUO_mwlfivap_4orb1",
@@ -459,7 +645,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30993,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30993
       },
       {
         "id": "CUO_mwlfivap_obuff",
@@ -470,7 +662,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30993,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30993
       },
       {
         "id": "CUO_mwlfivap_w413o",
@@ -481,7 +679,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30993,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30993
       },
       {
         "id": "CUO_mwlfivap_9hmz6",
@@ -492,7 +696,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30993,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30993
       },
       {
         "id": "CUO_mwlfivap_y0nnd",
@@ -503,7 +713,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30999,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30999
       }
     ]
   },
@@ -530,7 +746,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwilzt39_fwh1q",
@@ -541,7 +763,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 5000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 5000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 5000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwilzt39_952jo",
@@ -552,7 +780,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwilzt39_iy12v",
@@ -563,7 +797,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwilzt39_0fob2",
@@ -574,7 +814,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwilzt39_02v7p",
@@ -585,7 +831,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwilzt39_q9mfl",
@@ -596,7 +848,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mwilzt39_7rjdx",
@@ -607,7 +865,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103316,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103316
       }
     ]
   },
@@ -634,7 +898,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 5000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 5000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 5000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwaw3a2a_1nnlf",
@@ -645,7 +915,13 @@
         "latePaidAmount": 10000,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 10000,
+        "latePaidApplied": 10000,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwaw3a2a_s5yi6",
@@ -656,7 +932,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 5000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 5000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 5000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mwaw3a2b_4fyid",
@@ -667,7 +949,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 181625,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 181625
       }
     ]
   },
@@ -694,7 +982,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 1000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 1000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 1000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mw5a7o7e_28qbp",
@@ -705,7 +999,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mw5a7o7e_aqw3q",
@@ -716,7 +1016,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 1000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 1000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 1000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mw5a7o7e_yndd9",
@@ -727,7 +1033,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mw5a7o7e_6ahfz",
@@ -738,7 +1050,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mw5a7o7e_hhdsx",
@@ -749,7 +1067,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mw5a7o7e_q720o",
@@ -760,7 +1084,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mw5a7o7e_fdarb",
@@ -771,7 +1101,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103316,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103316
       }
     ]
   },
@@ -798,7 +1134,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 2000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 2000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 2000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mw2gg9qo_60cup",
@@ -809,7 +1151,13 @@
         "latePaidAmount": 2000,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 2000,
+        "latePaidApplied": 2000,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mw2gg9qo_7qjpy",
@@ -820,7 +1168,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 1000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 1000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 1000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mw2gg9qo_m7z0g",
@@ -831,7 +1185,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 41325,
+        "lateRawAccrued": 4000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 4000,
+        "pendingTotal": 45325
       },
       {
         "id": "CUO_mw2gg9qo_kmc2j",
@@ -842,7 +1202,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 41325,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 41325
       },
       {
         "id": "CUO_mw2gg9qo_ct116",
@@ -853,7 +1219,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 41325,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 41325
       },
       {
         "id": "CUO_mw2gg9qo_wyo9m",
@@ -864,7 +1236,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 41325,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 41325
       },
       {
         "id": "CUO_mw2gg9qo_qqudf",
@@ -875,7 +1253,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 41325,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 41325
       }
     ]
   },
@@ -902,7 +1286,13 @@
         "latePaidAmount": 5000,
         "lateCondonedAmount": 5000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 10000,
+        "latePaidApplied": 5000,
+        "lateCondonedApplied": 5000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvzhxa42_f7fxx",
@@ -913,7 +1303,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 100000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 100000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 100000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvzhxa42_gn68z",
@@ -924,7 +1320,13 @@
         "latePaidAmount": 75000,
         "lateCondonedAmount": 5000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 80000,
+        "latePaidApplied": 75000,
+        "lateCondonedApplied": 5000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvzhxa42_elaty",
@@ -935,7 +1337,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 45000,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 58248,
+        "lateRawAccrued": 45000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 45000,
+        "lateDue": 0,
+        "pendingTotal": 58248
       },
       {
         "id": "CUO_mvzhxa42_beryp",
@@ -946,7 +1354,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 10000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 10000,
+        "pendingTotal": 113312
       },
       {
         "id": "CUO_mvzhxa42_ewh3g",
@@ -957,7 +1371,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mvzhxa42_ixx22",
@@ -968,7 +1388,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103312,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103312
       },
       {
         "id": "CUO_mvzhxa42_3iwyb",
@@ -979,7 +1405,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 103316,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 103316
       }
     ]
   },
@@ -1006,7 +1438,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvvrp2x7_tvssp",
@@ -1017,7 +1455,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 3000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 3000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 3000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvvrp2x7_l37vw",
@@ -1028,7 +1472,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvvrp2x7_4ffox",
@@ -1039,7 +1489,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 3000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 3000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 3000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvvrp2x7_3qmmp",
@@ -1050,7 +1506,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvvrp2x7_u01h3",
@@ -1061,7 +1523,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 61987,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 61987
       },
       {
         "id": "CUO_mvvrp2x7_0a863",
@@ -1072,7 +1540,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 61987,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 61987
       },
       {
         "id": "CUO_mvvrp2x7_1llmk",
@@ -1083,7 +1557,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 61991,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 61991
       }
     ]
   },
@@ -1110,7 +1590,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 2500,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 2500,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 2500,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvmoserp_ruyy4",
@@ -1121,7 +1607,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvmoserp_f13to",
@@ -1132,7 +1624,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvmoserp_dcefe",
@@ -1143,7 +1641,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 17500,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 17500,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 17500,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvmoserp_zdvlt",
@@ -1154,7 +1658,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 2500,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 2500,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 2500,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvmoserp_tkgj1",
@@ -1165,7 +1675,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 51656,
+        "lateRawAccrued": 2500,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 2500,
+        "pendingTotal": 54156
       },
       {
         "id": "CUO_mvmoserp_n1eyv",
@@ -1176,7 +1692,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 51656,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 51656
       },
       {
         "id": "CUO_mvmoserp_ijhd9",
@@ -1187,7 +1709,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 51658,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 51658
       }
     ]
   },
@@ -1214,7 +1742,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvd8lkh5_ff51m",
@@ -1225,7 +1759,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvd8lkh5_qjhpj",
@@ -1236,7 +1776,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvd8lkh5_ddhlp",
@@ -1247,7 +1793,13 @@
         "latePaidAmount": 3000,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 3000,
+        "latePaidApplied": 3000,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvd8lkh5_cjsbc",
@@ -1258,7 +1810,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvd8lkh5_nlr0t",
@@ -1269,7 +1827,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 4000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 4000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 4000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvd8lkh5_ytatl",
@@ -1280,7 +1844,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30993,
+        "lateRawAccrued": 1000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 1000,
+        "pendingTotal": 31993
       },
       {
         "id": "CUO_mvd8lkh5_x9aro",
@@ -1291,7 +1861,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30999,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30999
       }
     ]
   },
@@ -1318,7 +1894,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvcpq9xn_1jfk5",
@@ -1329,7 +1911,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvcpq9xn_fsuoj",
@@ -1340,7 +1928,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvcpq9xn_7ogsk",
@@ -1351,7 +1945,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvcpq9xn_22m3i",
@@ -1362,7 +1962,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvcpq9xn_ixrip",
@@ -1373,7 +1979,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvcpq9xn_y9c0w",
@@ -1384,7 +1996,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mvcpq9xn_med69",
@@ -1395,7 +2013,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 41325,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 41325
       }
     ]
   },
@@ -1422,7 +2046,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mv5nfbef_j3ya4",
@@ -1433,7 +2063,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mv5nfbef_874fo",
@@ -1444,7 +2080,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 4500,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 4500,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 4500,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mv5nfbef_qbkkp",
@@ -1455,7 +2097,13 @@
         "latePaidAmount": 4500,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 4500,
+        "latePaidApplied": 4500,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mv5nfbef_1a9vq",
@@ -1466,7 +2114,13 @@
         "latePaidAmount": 3000,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 3000,
+        "latePaidApplied": 3000,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mv5nfbef_vzzn5",
@@ -1477,7 +2131,13 @@
         "latePaidAmount": 4500,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 4500,
+        "latePaidApplied": 4500,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mv5nfbef_vridp",
@@ -1488,7 +2148,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 3000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 3000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 3000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mv5nfbef_fmepk",
@@ -1499,7 +2165,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 30999,
+        "lateRawAccrued": 0,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 0,
+        "pendingTotal": 30999
       }
     ]
   },
@@ -1526,7 +2198,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 25000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 25000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 25000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mthtxtna_t9tnw",
@@ -1537,7 +2215,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 40000,
         "discountAmount": 0,
-        "status": "pagado"
+        "status": "pagado",
+        "pendingBase": 0,
+        "lateRawAccrued": 40000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 40000,
+        "lateDue": 0,
+        "pendingTotal": 0
       },
       {
         "id": "CUO_mthtxtna_p7cfx",
@@ -1548,7 +2232,13 @@
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pendiente",
+        "pendingBase": 500000,
+        "lateRawAccrued": 10000,
+        "latePaidApplied": 0,
+        "lateCondonedApplied": 0,
+        "lateDue": 10000,
+        "pendingTotal": 510000
       }
     ]
   }

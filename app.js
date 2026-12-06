@@ -35,7 +35,11 @@
     progressFill: document.getElementById("progressFill"),
     updatedAt: document.getElementById("updatedAt"),
     installmentsBody: document.getElementById("installmentsBody"),
-    whatsappBtn: document.getElementById("whatsappBtn")
+    whatsappBtn: document.getElementById("whatsappBtn"),
+    lateSummary: document.getElementById("lateSummary"),
+    lateDays: document.getElementById("lateDays"),
+    lateAmount: document.getElementById("lateAmount"),
+    currentPending: document.getElementById("currentPending")
   };
 
   let portalRows = null;
@@ -103,7 +107,9 @@
     const state = classifyAccount(row);
     const total = numberOf(row.total);
     const paid = Math.min(total, numberOf(row.pagado));
-    const pending = Math.max(0, numberOf(row.pendiente));
+    const recordedPending = Number(row.pendiente);
+    const calculatedPending = numberOf(row.total) - numberOf(row.pagado) + numberOf(row.mora);
+    const pending = Math.max(0, Number.isFinite(recordedPending) ? recordedPending : calculatedPending);
     const pct = total > 0 ? Math.min(100, Math.round((paid / total) * 100)) : 0;
     const next = nextPendingInstallment(row.installments || []);
 
@@ -124,6 +130,7 @@
     els.totalAmount.textContent = money(total);
     els.paidAmount.textContent = money(paid);
     els.pendingAmount.textContent = money(pending);
+    renderLateSummary(row, pending);
     els.nextDue.textContent = next ? formatDate(next.dueDate) : "-";
     els.nextDueLabel.textContent = next ? next.label : "Préstamo cancelado o sin cuotas pendientes";
 
@@ -202,17 +209,22 @@
 
     installments.forEach((item, index) => {
       const amount = numberOf(item.amount);
-      const paid = Math.min(amount, numberOf(item.paidAmount));
-      const balance = Math.max(0, amount - paid);
+      const baseBalance = installmentBaseBalance(item);
+      const lateDue = Math.max(0, numberOf(item.lateDue));
+      const balance = baseBalance + lateDue;
       const status = classifyInstallment(item);
+      const overdueDays = daysLate(item.dueDate, balance);
+      const balanceDetail = lateDue > 0
+        ? `<small class="installment-balance-detail">Incluye mora: ${money(lateDue)}</small>`
+        : "";
       const tr = document.createElement("tr");
       tr.className = `installment-row ${status.kind}`;
       tr.innerHTML = `
         <td>${escapeHtml(item.number || index + 1)}</td>
         <td>${formatDate(item.dueDate)}</td>
         <td>${money(amount)}</td>
-        <td>${money(paid)}</td>
-        <td>${money(balance)}</td>
+        <td><span class="installment-balance-total">${money(balance)}</span>${balanceDetail}</td>
+        <td>${overdueDays > 0 ? `${overdueDays} ${overdueDays === 1 ? "día" : "días"}` : "—"}</td>
         <td><span class="installment-status ${status.kind}">${status.label}</span></td>
       `;
       els.installmentsBody.appendChild(tr);
@@ -231,10 +243,43 @@
     els.whatsappBtn.classList.remove("hidden");
   }
 
+  function renderLateSummary(row, pendingAmount) {
+    const installments = Array.isArray(row.installments) ? row.installments : [];
+    const overdue = installments
+      .map((item) => ({ item, days: daysLate(item.dueDate, installmentBalance(item)) }))
+      .filter((entry) => entry.days > 0);
+    const maxDays = overdue.reduce((max, entry) => Math.max(max, entry.days), 0);
+    const mora = Math.max(0, numberOf(row.mora));
+
+    // row.pendiente ya representa el saldo actualizado publicado por el sistema.
+    // No se vuelve a sumar row.mora para evitar duplicar la mora.
+    els.lateDays.textContent = `${maxDays} ${maxDays === 1 ? "día" : "días"}`;
+    els.lateAmount.textContent = money(mora);
+    els.currentPending.textContent = money(pendingAmount);
+
+    const hasMora = mora > 0 || maxDays > 0 || String(row.estado || "").toLowerCase() === "moroso";
+    els.lateSummary.classList.toggle("hidden", !hasMora);
+  }
+
+  function daysLate(dueDate, balance) {
+    if (numberOf(balance) <= 0) return 0;
+    const due = dateKey(dueDate);
+    if (!due) return 0;
+    const today = todayKey();
+    if (due >= today) return 0;
+    const dueUtc = Date.parse(`${due}T00:00:00Z`);
+    const todayUtc = Date.parse(`${today}T00:00:00Z`);
+    return Math.max(0, Math.floor((todayUtc - dueUtc) / 86400000));
+  }
+
   function classifyAccount(row) {
     const pending = numberOf(row.pendiente);
-    if (String(row.estado || "").toLowerCase() === "cancelado" || pending <= 0) {
+    const loanState = String(row.estado || "").trim().toLowerCase();
+    if (loanState === "cancelado" || pending <= 0) {
       return { kind: "ok", label: "Cancelado" };
+    }
+    if (["moroso", "atrasado", "vencido", "late"].includes(loanState)) {
+      return { kind: "bad", label: "Atrasado" };
     }
 
     const installments = Array.isArray(row.installments) ? row.installments : [];
@@ -253,35 +298,22 @@
   }
 
   function classifyInstallment(item) {
-    const balance = installmentBalance(item);
+    const baseBalance = installmentBaseBalance(item);
+    const lateDue = Math.max(0, numberOf(item.lateDue));
+    const balance = baseBalance + lateDue;
     const paid = numberOf(item.paidAmount);
+    if (baseBalance <= 0 && lateDue > 0) return { kind: "bad", label: "Mora pendiente", code: "lateFee" };
     if (balance <= 0) return { kind: "ok", label: "Pagada", code: "paid" };
 
     const due = dateKey(item.dueDate);
     const today = todayKey();
     const tomorrow = addDaysKey(1);
-    const sourceStatus = String(item.status || "").trim().toLowerCase();
 
-    // El estado explícito "pendiente" del portal es la fuente de verdad:
-    // no convertirlo automáticamente en "atrasado" solo porque la fecha
-    // almacenada quedó en el pasado. Los estados vencido/atrasado explícitos
-    // sí conservan la clasificación de mora.
-    if (sourceStatus === "atrasado" || sourceStatus === "vencido" || sourceStatus === "late") {
-      return { kind: "bad", label: "Atrasada", code: "late" };
-    }
-
+    if (paid > 0 && due && due < today) return { kind: "bad", label: "Parcial vencida", code: "latePartial" };
+    if (due && due < today) return { kind: "bad", label: "Atrasada", code: "late" };
     if (paid > 0 && due === today) return { kind: "warn", label: "Parcial hoy", code: "partialToday" };
     if (due === today) return { kind: "warn", label: "Vence hoy", code: "today" };
     if (due === tomorrow) return { kind: "warn", label: "Vence mañana", code: "tomorrow" };
-
-    // Solo calcular atraso por fecha cuando el archivo no trae un estado
-    // explícito pendiente. Así se evita reclasificar datos confirmados.
-    if (sourceStatus !== "pendiente" && due && due < today) {
-      return paid > 0
-        ? { kind: "bad", label: "Parcial vencida", code: "latePartial" }
-        : { kind: "bad", label: "Atrasada", code: "late" };
-    }
-
     if (paid > 0) return { kind: "neutral", label: "Pago parcial", code: "partial" };
     return { kind: "neutral", label: "Pendiente", code: "pending" };
   }
@@ -299,10 +331,17 @@
     };
   }
 
-  function installmentBalance(item) {
+  function installmentBaseBalance(item) {
+    const explicitBase = Number(item.pendingBase);
+    if (Number.isFinite(explicitBase)) return Math.max(0, explicitBase);
     const amount = numberOf(item.amount);
     const paid = numberOf(item.paidAmount);
-    return Math.max(0, amount - paid);
+    const discount = numberOf(item.discountAmount);
+    return Math.max(0, amount - paid - discount);
+  }
+
+  function installmentBalance(item) {
+    return installmentBaseBalance(item) + Math.max(0, numberOf(item.lateDue));
   }
 
   function normalizeId(value) {

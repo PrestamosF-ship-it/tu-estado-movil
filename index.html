@@ -94,12 +94,12 @@
           <article class="metric card">
             <span>Pagado</span>
             <strong id="paidAmount">$0</strong>
-            <small>Cuotas abonadas</small>
+            <small>Total abonado acumulado</small>
           </article>
           <article class="metric card emphasis">
             <span>Pendiente</span>
             <strong id="pendingAmount">$0</strong>
-            <small>Saldo base informado</small>
+            <small>Incluye pagos parciales y mora registrada</small>
           </article>
           <article class="metric card">
             <span>Próximo vencimiento</span>
@@ -107,6 +107,26 @@
             <small id="nextDueLabel">Sin cuotas pendientes</small>
           </article>
         </div>
+        <section id="lateSummary" class="card late-summary hidden" aria-live="polite">
+          <h3>Detalle de mora</h3>
+          <div class="late-summary-grid">
+            <article class="late-metric">
+              <span>Días de mora</span>
+              <strong id="lateDays">0 días</strong>
+              <small>Desde el vencimiento más antiguo con saldo</small>
+            </article>
+            <article class="late-metric">
+              <span>Importe de mora</span>
+              <strong id="lateAmount">$0</strong>
+              <small>Mora registrada en el sistema</small>
+            </article>
+            <article class="late-metric late-total">
+              <span>Pendiente actual</span>
+              <strong id="currentPending">$0</strong>
+              <small>Importe informado, incluye mora registrada</small>
+            </article>
+          </div>
+        </section>
         <section class="card progress-card">
           <div class="progress-head">
             <div>
@@ -132,8 +152,8 @@
                   <th>Cuota</th>
                   <th>Vencimiento</th>
                   <th>Importe</th>
-                  <th>Pagado</th>
                   <th>Saldo</th>
+                  <th>Días de mora</th>
                   <th>Estado</th>
                 </tr>
               </thead>
@@ -144,8 +164,7 @@
         <section class="card note-card">
           <h3>Importante</h3>
           <p>
-            Este portal muestra el saldo base publicado en el último archivo de datos. Si existe mora,
-            condonación o ajuste manual posterior, confirmalo directamente con Préstamos Flash.
+            Los pagos parciales se descuentan del saldo pendiente y se reflejan en los totales, sin mostrar movimientos individuales. Los días y el importe de mora corresponden a los datos registrados por Préstamos Flash.
           </p>
           <a id="whatsappBtn" class="btn whatsapp hidden" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
         </section>
@@ -156,7 +175,7 @@
     <span id="footerText">Información actualizada según el último respaldo publicado.</span>
   </footer>
 
-  <script src="config.js?v=20261205-3"></script>
-  <script src="app.js?v=20261205-3"></script>
+  <script src="config.js?v=20261205-4"></script>
+  <script src="app.js?v=20261205-4"></script>
 </body>
 </html>
