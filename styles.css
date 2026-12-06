@@ -1027,3 +1027,91 @@ td { color: #eaf5f9; font-size: 0.9rem; }
 .installment-balance-total {
   font-weight: 700;
 }
+
+
+/* AJUSTE DE CONSISTENCIA: tabla de cuotas móvil con la misma estructura que escritorio.
+   En pantallas estrechas se desplaza horizontalmente en lugar de comprimir columnas
+   y mezclar el desglose de mora con los importes. */
+@media (max-width: 680px) {
+  .installments-card .table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 18px;
+    padding-bottom: 6px;
+  }
+
+  .installments-card table {
+    width: 100%;
+    min-width: 700px !important;
+    max-width: none;
+    table-layout: auto !important;
+    border-collapse: collapse;
+  }
+
+  .installments-card th,
+  .installments-card td {
+    min-width: 0;
+    padding: 12px 14px;
+    overflow: visible;
+    white-space: nowrap;
+    text-overflow: clip;
+    line-height: 1.35;
+    font-size: 0.82rem;
+  }
+
+  .installments-card th {
+    font-size: 0.72rem;
+    letter-spacing: 0.02em;
+  }
+
+  /* Se conserva el nombre completo de las seis columnas de escritorio. */
+  .installments-card th:nth-child(1)::after,
+  .installments-card th:nth-child(2)::after,
+  .installments-card th:nth-child(3)::after,
+  .installments-card th:nth-child(4)::after,
+  .installments-card th:nth-child(5)::after,
+  .installments-card th:nth-child(6)::after {
+    content: none !important;
+  }
+
+  .installments-card th:nth-child(1),
+  .installments-card td:nth-child(1) { width: auto; }
+  .installments-card th:nth-child(2),
+  .installments-card td:nth-child(2) { width: auto; }
+  .installments-card th:nth-child(3),
+  .installments-card td:nth-child(3) { width: auto; }
+  .installments-card th:nth-child(4),
+  .installments-card td:nth-child(4) { width: auto; }
+  .installments-card th:nth-child(5),
+  .installments-card td:nth-child(5) { width: auto; }
+  .installments-card th:nth-child(6),
+  .installments-card td:nth-child(6) { width: auto; }
+
+  .installments-card tbody .installment-row td:first-child {
+    padding-left: 17px;
+  }
+
+  .installment-status {
+    width: auto;
+    min-width: 86px;
+    max-width: none;
+    padding: 7px 11px;
+    font-size: 0.73rem;
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+
+  /* La mora queda debajo del saldo, no pegada al importe ni recortada. */
+  .installment-balance-detail {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.72rem;
+    line-height: 1.25;
+    white-space: nowrap;
+    opacity: 0.78;
+  }
+}
